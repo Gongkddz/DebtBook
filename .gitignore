@@ -1,0 +1,23 @@
+# 构建产物
+.gradle/
+.kotlin/
+build/
+*.apk
+*.aab
+
+# 本机环境
+local.properties
+.toolchain/
+.gradle-home/
+keystore.properties
+*.jks
+*.keystore
+
+# IDE / 系统
+.idea/
+*.iml
+.DS_Store
+.vscode/
+
+# 临时
+.tavily/
