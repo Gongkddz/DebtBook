@@ -12,6 +12,7 @@
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![License](https://img.shields.io/badge/License-MIT-C08457.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Gongkddz/DebtBook?color=2B3A67)](https://github.com/Gongkddz/DebtBook/releases)
+[![CI](https://github.com/Gongkddz/DebtBook/actions/workflows/android.yml/badge.svg)](https://github.com/Gongkddz/DebtBook/actions/workflows/android.yml)
 
 [下载 APK](https://github.com/Gongkddz/DebtBook/releases/latest) · [算法说明](docs/how-it-works.md) · [更新日志](CHANGELOG.md)
 
@@ -107,7 +108,7 @@ keyAlias=***
 keyPassword=***
 ```
 
-CI：仓库提供现成的 [`docs/ci/android.yml`](docs/ci/android.yml) 工作流（push / PR 跑测试并产出 debug APK；推 `v*` tag 时构建 release APK 并发布到 GitHub Release）。启用方法：复制到 `.github/workflows/android.yml` 并提交——需要带 `workflow` 权限的 GitHub 令牌，所以当前版本没有自动放进去。
+CI：已启用 [GitHub Actions](https://github.com/Gongkddz/DebtBook/actions/workflows/android.yml)（`.github/workflows/android.yml`）——push / PR 自动跑单元测试并产出 debug APK；推 `v*` tag 时构建 release APK 并发布到 GitHub Release；也可在 Actions 页手动触发。
 
 ## 项目结构
 
